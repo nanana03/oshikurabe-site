@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>개인정보처리방침 — 推しくらべ (Oshi Check)</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header class="hero">
+    <h1 style="font-size:1.6rem">개인정보처리방침</h1>
+    <div class="en">推しくらべ (Oshi Check)</div>
+    <p class="small" style="margin-top:10px"><a href="privacy.html" lang="ja">日本語</a> ・ <a href="privacy_en.html" lang="en">English</a> ・ <a href="privacy_zh.html" lang="zh-Hant">繁體中文</a></p>
+  </header>
+
+  <p>본 방침은 iOS 앱 「推しくらべ」(영문명: Oshi Check, 이하 「본 앱」)에서의 이용자 정보 취급에 대해 정한 것입니다.</p>
+
+  <h2>1. 수집하는 정보</h2>
+  <div class="card">
+    <p>본 앱은 이용자의 허가(Google 계정 로그인 및 동의)에 근거하여 YouTube Data API를 통해 다음 정보를 취득합니다.</p>
+    <ul>
+      <li><strong>YouTube 구독 채널 목록</strong>(채널명・채널 ID・아이콘 이미지・채널의 공개 정보〔설명문・키워드・주제 카테고리〕) — 읽기 전용 범위(scope)만 사용하며, 계정의 다른 정보에는 일절 접근하지 않습니다.</li>
+    </ul>
+    <p>본 앱이 자체적으로 성명・이메일 주소・위치정보 등을 취득하는 일은 없습니다.</p>
+  </div>
+
+  <h2>2. 이용 목적</h2>
+  <div class="card">
+    <ul>
+      <li>가져온 채널 목록을 단말기 내에 표시하여, 이용자가 「공유해도 되는 최애」를 선택할 수 있도록 하기 위해</li>
+      <li>채널을 장르별로 자동 분류하여, 목록을 보기 쉽게 그룹으로 표시하기 위해</li>
+      <li>대면한 상대와 「공통의 최애・공통 장르・궁합도」를 대조하기 위해</li>
+    </ul>
+  </div>
+
+  <h2>3. 저장 위치와 보유 기간</h2>
+  <div class="card">
+    <ul>
+      <li>가져온 채널 목록(카탈로그)은 <strong>이용자의 단말기 내에만</strong> 저장됩니다. 운영자의 서버에는 저장되지 않습니다.</li>
+      <li>카탈로그는 가져온 시점부터 <strong>30일 후 자동으로 삭제</strong>됩니다(다시 가져오기로 갱신할 수 있습니다).</li>
+      <li>이용자가 공유용으로 선택한 채널 목록도 단말기 내에만 저장됩니다.</li>
+      <li><strong>앱을 삭제하면 단말기 내의 모든 데이터가 삭제됩니다.</strong></li>
+    </ul>
+  </div>
+
+  <h2>4. 외부로의 전송</h2>
+  <div class="card">
+    <h3>장르 분류를 위한 전송</h3>
+    <p>채널의 장르 자동 분류를 위해, 채널의 <strong>공개 정보만</strong>(채널 ID・채널명・설명문・키워드・주제 카테고리)을 운영자의 분류 서버(Google Cloud 도쿄 리전)로 전송하여 분류 결과를 받습니다. 분류 결과는 동일 채널의 재분류를 피하기 위해 서버 측에 캐시됩니다. <strong>누가 어떤 채널을 구독하고 있는지에 관한 정보(계정 정보, 구독 목록으로서의 묶음)는 전송・저장되지 않습니다.</strong></p>
+    <h3>대면 대조 시의 통신</h3>
+    <p>상대방과의 대조는 그 자리의 단말기끼리의 직접 통신(로컬 네트워크／근접 통신)으로 이루어지며, <strong>대조 내용이 운영자를 포함한 외부 서버를 경유하는 일은 없습니다</strong>. 대조에는 암호학적 기법(PSI: Private Set Intersection)을 사용하고 있으며, <strong>일치한 항목만</strong>이 상호 공개되고, 일치하지 않은 항목은 상대방에게도 알려지지 않습니다.</p>
+  </div>
+
+  <h2>5. 광고・인앱 결제・제3자 제공</h2>
+  <div class="card">
+    <h3>광고</h3>
+    <p>본 앱은 무료로 이용하실 수 있습니다. 1일 1회의 무료 대조를 초과하여 이용하는 경우, 리워드 광고(동영상 광고)를 시청함으로써 대조 횟수를 회복할 수 있습니다. 광고 게재에는 Google AdMob을 사용하고 있습니다.</p>
+    <ul>
+      <li>AdMob은 광고 게재・부정 방지・노출 횟수 측정을 위해 기기 식별자나 광고의 표시・조작에 관한 정보를 취득하는 경우가 있습니다. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google의 정책 및 약관</a>을 참조해 주십시오.</li>
+      <li>본 앱은 <strong>비개인화 광고만을 요청하는 설정</strong>으로 운용하고 있으며, 앱이나 웹사이트를 넘나드는 이용자 추적은 하지 않습니다(App Tracking Transparency의 허가도 요구하지 않습니다).</li>
+      <li><strong>가져온 채널 목록・선택한 최애・대조 결과가 광고 사업자에게 전달되는 일은 없습니다.</strong></li>
+    </ul>
+    <h3>인앱 결제</h3>
+    <p>매절형 「Oshikurabe Pro」를 구입하면 광고가 표시되지 않게 되고, 대조 횟수가 무제한이 됩니다. 구입・복원 처리는 Apple의 App Store(StoreKit)가 수행하며, <strong>운영자가 결제 정보를 취득・보관하는 일은 없습니다</strong>.</p>
+    <h3>제3자 제공</h3>
+    <p>위 이외에 이용자의 정보를 제3자에게 제공・판매하는 일은 없습니다.</p>
+  </div>
+
+  <h2>6. Google 사용자 데이터의 취급 (Limited Use)</h2>
+  <div class="card">
+    <p>본 앱에 의한 Google API로부터 취득한 정보의 이용은 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>(Limited Use 요건 포함)를 준수합니다. 취득한 데이터는 위 제2조의 기능 제공을 위해서만 사용하며, 그 외의 목적(광고・매각・신용 판단 등)에는 사용하지 않습니다.</p>
+  </div>
+
+  <h2>7. YouTube API Services</h2>
+  <div class="card">
+    <p>본 앱은 YouTube API Services를 사용하고 있습니다. 이용자에게는 <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube 서비스 약관</a> 및 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>이 적용됩니다.</p>
+    <p>본 앱에 허가한 접근 권한은 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google 계정의 보안 설정 페이지</a>에서 언제든지 취소할 수 있습니다.</p>
+  </div>
+
+  <h2>8. 방침의 변경</h2>
+  <div class="card">
+    <p>본 방침을 변경하는 경우에는 본 페이지에서 공지합니다. 중요한 변경이 있는 경우에는 앱 내에서도 알려드립니다.</p>
+  </div>
+
+  <h2>9. 문의</h2>
+  <div class="card">
+    <p>본 방침에 관한 문의는 <a href="mailto:nanana03info@gmail.com">nanana03info@gmail.com</a>으로 부탁드립니다.</p>
+  </div>
+
+  <p class="small">제정일: 2026년 7월 20일 ／ 최종 개정일: 2026년 7월 28일(광고・인앱 결제에 관한 기재를 추가)</p>
+
+  <footer>
+    <a href="index.html">홈으로</a>
+    <p style="margin-top:10px">© 2026 推しくらべ (Oshi Check)</p>
+  </footer>
+</main>
+</body>
+</html>

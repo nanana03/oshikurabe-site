@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隱私權政策 — 推しくらべ (Oshi Check)</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header class="hero">
+    <h1 style="font-size:1.6rem">隱私權政策</h1>
+    <div class="en">推しくらべ (Oshi Check)</div>
+    <p class="small" style="margin-top:10px"><a href="privacy.html" lang="ja">日本語</a> ・ <a href="privacy_en.html" lang="en">English</a> ・ <a href="privacy_ko.html" lang="ko">한국어</a></p>
+  </header>
+
+  <p>本政策規範 iOS 應用程式「推しくらべ」（英文名稱：Oshi Check，以下稱「本應用程式」）對使用者資訊的處理方式。</p>
+
+  <h2>1. 收集的資訊</h2>
+  <div class="card">
+    <p>本應用程式在取得使用者許可（透過 Google 帳戶登入並同意）後，透過 YouTube Data API 取得下列資訊。</p>
+    <ul>
+      <li><strong>YouTube 訂閱頻道清單</strong>（頻道名稱、頻道 ID、圖示影像、頻道的公開資訊〔說明文字、關鍵字、主題分類〕）— 僅使用唯讀範圍（scope），完全不存取帳戶的其他資訊。</li>
+    </ul>
+    <p>本應用程式不會自行取得姓名、電子郵件地址、位置資訊等。</p>
+  </div>
+
+  <h2>2. 使用目的</h2>
+  <div class="card">
+    <ul>
+      <li>為了在裝置內顯示匯入的頻道清單，讓使用者能夠選擇「可以分享的推」</li>
+      <li>為了將頻道自動分類至各類型，並以易於瀏覽的群組方式顯示清單</li>
+      <li>為了與面對面的對象比對「共同的推、共同類型、契合度」</li>
+    </ul>
+  </div>
+
+  <h2>3. 儲存位置與保存期間</h2>
+  <div class="card">
+    <ul>
+      <li>匯入的頻道清單（目錄）<strong>僅儲存於使用者的裝置內</strong>，不會儲存於營運者的伺服器。</li>
+      <li>目錄自匯入起 <strong>30 天後會自動刪除</strong>（可透過重新匯入更新）。</li>
+      <li>使用者選擇用於分享的頻道清單同樣僅儲存於裝置內。</li>
+      <li><strong>刪除應用程式後，裝置內的所有資料都會被清除。</strong></li>
+    </ul>
+  </div>
+
+  <h2>4. 對外傳送</h2>
+  <div class="card">
+    <h3>為類型分類而傳送</h3>
+    <p>為了自動分類頻道類型，僅將頻道的<strong>公開資訊</strong>（頻道 ID、頻道名稱、說明文字、關鍵字、主題分類）傳送至營運者的分類伺服器（Google Cloud 東京區域）以取得分類結果。分類結果會快取於伺服器端，以避免對相同頻道重複分類。<strong>關於誰訂閱了哪些頻道的資訊（帳戶資訊、作為訂閱清單整體的組合）不會被傳送或儲存。</strong></p>
+    <h3>面對面比對時的通訊</h3>
+    <p>與對方的比對是透過現場裝置之間的直接通訊（區域網路／近距離通訊）進行，<strong>比對內容不會經由包含營運者在內的任何外部伺服器</strong>。比對採用密碼學方法（PSI: Private Set Intersection），<strong>僅有相符的項目</strong>會相互揭露，未相符的項目對方也無從得知。</p>
+  </div>
+
+  <h2>5. 廣告、應用程式內購買、第三方提供</h2>
+  <div class="card">
+    <h3>廣告</h3>
+    <p>本應用程式可免費使用。若要超過每日 1 次的免費比對繼續使用，可透過觀看獎勵廣告（影片廣告）來恢復比對次數。廣告放送使用 Google AdMob。</p>
+    <ul>
+      <li>AdMob 可能為了放送廣告、防止濫用及計算曝光次數，取得裝置識別碼或廣告顯示與操作的相關資訊。詳情請參閱 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google 的政策與條款</a>。</li>
+      <li>本應用程式以<strong>僅要求非個人化廣告的設定</strong>運作，不會跨應用程式或網站追蹤使用者（也不會要求 App Tracking Transparency 的許可）。</li>
+      <li><strong>匯入的頻道清單、選擇的推、比對結果都不會提供給廣告業者。</strong></li>
+    </ul>
+    <h3>應用程式內購買</h3>
+    <p>購買買斷制的「Oshikurabe Pro」後，將不再顯示廣告，且比對次數變為無限制。購買與還原的處理由 Apple 的 App Store（StoreKit）執行，<strong>營運者不會取得或保存付款資訊</strong>。</p>
+    <h3>第三方提供</h3>
+    <p>除上述情形外，不會將使用者的資訊提供或販售給第三方。</p>
+  </div>
+
+  <h2>6. Google 使用者資料的處理（Limited Use）</h2>
+  <div class="card">
+    <p>本應用程式對透過 Google API 取得之資訊的使用，遵循 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>（包含 Limited Use 要求）。取得的資料僅用於提供上述第 2 條的功能，不用於其他目的（廣告、出售、信用評估等）。</p>
+  </div>
+
+  <h2>7. YouTube API Services</h2>
+  <div class="card">
+    <p>本應用程式使用 YouTube API Services。使用者適用 <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube 服務條款</a> 及 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a>。</p>
+    <p>授予本應用程式的存取權限，可隨時於 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google 帳戶的安全性設定頁面</a> 撤銷。</p>
+  </div>
+
+  <h2>8. 政策的變更</h2>
+  <div class="card">
+    <p>本政策如有變更，將於本頁公告。若有重大變更，也會在應用程式內通知。</p>
+  </div>
+
+  <h2>9. 聯絡方式</h2>
+  <div class="card">
+    <p>關於本政策的詢問，請寄至 <a href="mailto:nanana03info@gmail.com">nanana03info@gmail.com</a>。</p>
+  </div>
+
+  <p class="small">制定日：2026 年 7 月 20 日 ／ 最後修訂日：2026 年 7 月 28 日（新增廣告與應用程式內購買的相關記載）</p>
+
+  <footer>
+    <a href="index.html">返回首頁</a>
+    <p style="margin-top:10px">© 2026 推しくらべ (Oshi Check)</p>
+  </footer>
+</main>
+</body>
+</html>
