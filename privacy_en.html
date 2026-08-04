@@ -50,7 +50,7 @@
     <h3>For genre classification</h3>
     <p>To classify channels into genres, the App sends <strong>public channel information only</strong> (channel ID, channel name, description, keywords, topic categories) to our classification server (Google Cloud, Tokyo region) and receives the classification result. Results are cached on the server so that the same channel does not have to be classified again. <strong>No information about who subscribes to which channel — no account information and no subscription list as a set — is transmitted or stored.</strong></p>
     <h3>During a face-to-face match</h3>
-    <p>Matching is performed by direct communication between the two devices present (local network / proximity). <strong>Matching data never passes through any external server, including ours.</strong> The match uses a cryptographic technique (PSI: Private Set Intersection), so <strong>only the items you both have</strong> are revealed to each other; items that do not match are not disclosed to the other person.</p>
+    <p>Matching is performed by direct communication between the two devices present (local network / proximity). <strong>Matching data never passes through any external server, including ours.</strong> The match uses a cryptographic technique (PSI: Private Set Intersection), so <strong>only the items you both have</strong> are revealed to each other; items that do not match are not disclosed to the other person. However, <strong>the number of favorites you have registered and the number of tag types in each genre level are visible to the other person</strong> (they are exchanged so that both of you see the same compatibility score).</p>
   </div>
 
   <h2>5. Advertising, In-App Purchases, and Third Parties</h2>
