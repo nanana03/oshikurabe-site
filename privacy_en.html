@@ -70,7 +70,37 @@
 
   <h2>6. Google User Data (Limited Use)</h2>
   <div class="card">
-    <p>The App’s use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. Data obtained is used solely to provide the features described in Section 2, and is not used for any other purpose such as advertising, sale, or creditworthiness assessment.</p>
+    <p>The App’s use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h3>6-1. How the App uses Google user data</h3>
+    <p>The only Google user data the App obtains through Google APIs is <strong>your list of subscribed YouTube channels</strong>. The App requests <strong>a single scope</strong>, <code>https://www.googleapis.com/auth/youtube.readonly</code>, which is read-only. This data is used only for the following three purposes:</p>
+    <ul>
+      <li><strong>Displaying the list on your device</strong> — so that you can choose yourself which favorites you are willing to share.</li>
+      <li><strong>Automatic genre classification</strong> — so that the list can be grouped and displayed clearly.</li>
+      <li><strong>Face-to-face matching</strong> — to compute shared favorites, shared genres, and a compatibility score, using only the channels you explicitly selected.</li>
+    </ul>
+    <p>The data is <strong>not used for any other purpose</strong>. Specifically, it is not used for advertising or ad targeting, for sale to third parties, for creditworthiness assessment, or for <strong>training AI or machine learning models</strong>. We do not allow humans to read your Google user data.</p>
+
+    <h3>6-2. With whom we share, transfer, or disclose Google user data</h3>
+    <ul>
+      <li>We do <strong>not sell, rent, or transfer Google user data to any third party</strong>.</li>
+      <li>What is sent to our <strong>classification server</strong> (Google Cloud, Tokyo region, operated by us) is <strong>publicly available channel information only</strong> (channel ID, channel title, description, keywords, and topic categories). <strong>The link between a user and the channels they subscribe to — account identifiers, or the subscription list as a set — is never sent.</strong> The classification server does not log the content it receives.</li>
+      <li>Genre classification is performed using the <strong>Anthropic API</strong>. Only the publicly available channel information above is sent; <strong>no information that identifies a user is included</strong>. Anthropic does not, by default, use inputs or outputs from its commercial API to train its models. Classification results (channel ID to genre tags) are cached on the server to avoid re-classification, but <strong>no user information is stored</strong>.</li>
+      <li>The <strong>person you match with in person</strong> is shown only the items you explicitly selected for sharing <strong>that they also have</strong>, plus the counts described in Section 4.</li>
+      <li><strong>No Google user data is ever passed to advertising providers (Google AdMob).</strong></li>
+      <li>Apart from the above, we do not share, transfer, or disclose the data, except where required by law.</li>
+    </ul>
+
+    <h3>6-3. Data protection mechanisms for sensitive data</h3>
+    <ul>
+      <li><strong>On-device storage</strong>: The imported channel list is stored only on your device and is never stored on our servers. It is protected at the OS level by the iOS application sandbox.</li>
+      <li><strong>Automatic deletion</strong>: The imported list is <strong>automatically erased 30 days</strong> after import. Deleting the App erases all data on the device.</li>
+      <li><strong>Encryption in transit</strong>: All communication with external services uses <strong>HTTPS/TLS</strong>.</li>
+      <li><strong>Cryptographic matching</strong>: Face-to-face matching uses <strong>PSI (Private Set Intersection)</strong>, so nothing other than the matching items is disclosed either to the other person or to us. Matching runs over a direct device-to-device connection and does not pass through any external server.</li>
+      <li><strong>Access control</strong>: The classification server is protected by shared-secret authentication and is not open for anyone to call.</li>
+      <li><strong>Least privilege</strong>: The App requests exactly one read-only scope and no others.</li>
+      <li><strong>Revocation by the user</strong>: You can revoke the App’s access at any time from the <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google security settings page</a>.</li>
+    </ul>
   </div>
 
   <h2>7. YouTube API Services</h2>
@@ -89,7 +119,7 @@
     <p>For questions about this policy, please contact <a href="mailto:nanana03info@gmail.com">nanana03info@gmail.com</a>.</p>
   </div>
 
-  <p class="small">Effective: July 20, 2026 / Last updated: July 28, 2026 (added advertising and in-app purchase disclosures)</p>
+  <p class="small">Effective: July 20, 2026 / Last updated: August 4, 2026 (added disclosures on how Google user data is used, with whom it is shared, and how it is protected; disclosed that set sizes are visible to the other person during matching)</p>
 
   <footer>
     <a href="index.html">Back to top</a>

@@ -70,7 +70,37 @@
 
   <h2>6. Google ユーザーデータの取り扱い（Limited Use）</h2>
   <div class="card">
-    <p>本アプリによる Google API から取得した情報の利用は、<a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>（Limited Use の要件を含む）に準拠します。取得したデータは上記第2条の機能提供のためにのみ使用し、それ以外の目的（広告・売却・信用判断等）には使用しません。</p>
+    <p>本アプリによる Google API から取得した情報の利用は、<a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>（Limited Use の要件を含む）に準拠します。</p>
+
+    <h3>6-1. Google ユーザーデータの使用方法</h3>
+    <p>本アプリが Google API から取得する Google ユーザーデータは、<strong>YouTube の登録チャンネル一覧のみ</strong>です。要求するスコープは <code>https://www.googleapis.com/auth/youtube.readonly</code> の<strong>1つだけ</strong>で、読み取り専用です。用途は次の3つに限定されます。</p>
+    <ul>
+      <li><strong>端末内での一覧表示</strong> — 利用者が「共有してよい推し」を自分で選べるようにするため</li>
+      <li><strong>ジャンルの自動分類</strong> — 一覧を見やすくグループ表示するため</li>
+      <li><strong>対面での照合</strong> — 利用者が明示的に選んだチャンネルのみを対象に、共通の推し・共通ジャンル・相性度を算出するため</li>
+    </ul>
+    <p>これ以外の目的には<strong>一切使用しません</strong>。具体的には、広告のターゲティング、第三者への販売、信用力の判断、および <strong>AI／機械学習モデルの学習</strong>には使用しません。運営者が Google ユーザーデータを人間の目で閲覧することはありません。</p>
+
+    <h3>6-2. Google ユーザーデータの共有・移転・開示</h3>
+    <ul>
+      <li>運営者は Google ユーザーデータを<strong>いかなる第三者にも販売・貸与・移転しません</strong>。</li>
+      <li><strong>分類サーバー</strong>（Google Cloud 東京リージョン・運営者が管理）へ送信するのは、チャンネルの<strong>公開情報のみ</strong>（チャンネルID・チャンネル名・説明文・キーワード・トピックカテゴリ）です。<strong>どの利用者がどのチャンネルを登録しているかという結びつき（アカウント識別子・登録一覧としてのまとまり）は送信しません。</strong>分類サーバーは受信した内容をログに記録しません。</li>
+      <li>ジャンル分類の処理には <strong>Anthropic の API</strong> を利用します。送信されるのは上記の公開情報のみで、<strong>利用者を特定できる情報は含まれません</strong>。Anthropic は API 経由の入出力を既定でモデルの学習に使用しません。分類結果（チャンネルIDとジャンルタグの対応）は再分類を避けるためサーバー側にキャッシュされますが、<strong>利用者に関する情報は保存されません</strong>。</li>
+      <li><strong>対面の相手</strong>に開示されるのは、利用者が明示的に共有対象として選んだ項目のうち<strong>相手も持っていたもの</strong>、および第4条に記載した件数・タグ種類数のみです。</li>
+      <li><strong>広告事業者（Google AdMob）には Google ユーザーデータを一切渡しません。</strong></li>
+      <li>法令に基づく開示請求があった場合を除き、上記以外の共有・移転・開示は行いません。</li>
+    </ul>
+
+    <h3>6-3. 機微データの保護措置</h3>
+    <ul>
+      <li><strong>端末内保存</strong>：取り込んだチャンネル一覧は端末内にのみ保存し、運営者のサーバーには保存しません。iOS のアプリサンドボックスにより OS レベルで保護されます。</li>
+      <li><strong>自動削除</strong>：取り込みから<strong>30日で自動的に消去</strong>されます。アプリを削除すると端末内の全データが消去されます。</li>
+      <li><strong>通信の暗号化</strong>：外部との通信はすべて <strong>HTTPS/TLS</strong> で暗号化されます。</li>
+      <li><strong>暗号学的な照合</strong>：対面照合は <strong>PSI（Private Set Intersection）</strong> により、一致した項目以外は相手にも運営者にも開示されません。照合は端末どうしの直接通信で行われ、外部サーバーを経由しません。</li>
+      <li><strong>アクセス制御</strong>：分類サーバーは共有シークレットによる認証で保護されており、誰でも呼び出せる状態にはなっていません。</li>
+      <li><strong>最小権限</strong>：読み取り専用スコープを1つだけ要求し、それ以外のスコープは要求しません。</li>
+      <li><strong>利用者による取り消し</strong>：<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google アカウントのセキュリティ設定ページ</a> から、いつでもアクセス権を取り消せます。</li>
+    </ul>
   </div>
 
   <h2>7. YouTube API Services</h2>
@@ -89,7 +119,7 @@
     <p>本ポリシーに関するお問い合わせは <a href="mailto:nanana03info@gmail.com">nanana03info@gmail.com</a> までお願いします。</p>
   </div>
 
-  <p class="small">制定日: 2026年7月20日 ／ 最終改定日: 2026年7月28日（広告・アプリ内課金に関する記載を追加）</p>
+  <p class="small">制定日: 2026年7月20日 ／ 最終改定日: 2026年8月4日（Google ユーザーデータの使用方法・共有先・保護措置を明記／対面照合で件数が相互に見える点を追記）</p>
 
   <footer>
     <a href="index.html">トップへ戻る</a>
