@@ -7,72 +7,193 @@
   <meta name="description" content="対面で、推しYouTubeチャンネルの「かぶり」と相性度をその場で答え合わせ。一致しなかった推しはお互いに見えない、プライバシー第一のiOSアプリ。">
   <link rel="canonical" href="https://oshikurabe.nananasoft.com/">
   <!-- url-ok: https://myaccount.google.com/permissions （ログイン必須ページ＝未ログインだとサインインへ飛ぶのが正常。ログイン後は権限管理に着地する正しい入口） -->
-  <link rel="icon" href="icon.png">
+  <meta name="theme-color" content="#0E1026">
+  <link rel="icon" href="img/icon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yusei+Magic&amp;display=swap&amp;text=123%E3%80%81%E3%80%82%E3%81%82%E3%81%84%E3%81%86%E3%81%88%E3%81%8A%E3%81%8D%E3%81%8F%E3%81%90%E3%81%91%E3%81%93%E3%81%97%E3%81%9B%E3%81%9F%E3%81%A0%E3%81%A3%E3%81%A4%E3%81%A7%E3%81%A8%E3%81%AA%E3%81%AB%E3%81%AE%E3%81%AF%E3%81%B3%E3%81%B5%E3%81%B9%E3%82%80%E3%82%89%E3%82%8A%E3%82%8B%E3%82%8D%E3%82%8F%E3%82%92%E3%82%B2%E3%82%B5%E3%82%B9%E3%83%83%E3%83%86%E3%83%90%E3%83%97%E3%83%A0%E3%83%BC%E4%BA%92%E4%BC%9A%E4%BD%BF%E5%8F%96%E5%90%88%E5%90%8C%E5%AD%A6%E5%AF%BE%E6%89%8B%E6%8E%A8%E6%96%B9%E6%99%82%E6%9E%9C%E6%A5%BD%E6%AC%A1%E7%85%A7%E7%9B%B8%E7%AD%94%E7%B5%90%E8%A6%8B%E8%BE%BC%E9%80%9A%E9%87%8D%E9%9D%A2%E9%9F%B3">
+  <link rel="stylesheet" href="tokens.css">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<main>
-  <header class="hero">
-    <img class="icon" src="icon.png" alt="推しくらべのアプリアイコン">
-    <h1>推しくらべ</h1>
-    <div class="en">OSHI CHECK</div>
-    <p class="tagline">「推しくらべ」は、対面で、推しYouTubeチャンネルの「かぶり」と相性度を<br>その場で答え合わせするiOSアプリです。</p>
-    <span class="privacy-badge">🔒 一致した推しだけを開示 — 非一致はお互いに見えません</span>
-  </header>
+<body class="home">
+<a class="skip" href="#content">本文へ移動</a>
+<header class="masthead">
+  <a class="wordmark" href="./" aria-label="推しくらべ トップ">
+    <img src="img/icon-64.png" alt="" width="32" height="32">
+    <span>推しくらべ</span>
+  </a>
+  <nav class="masthead-nav" aria-label="サイト内">
+    <a class="hide-sm" href="#how">使い方</a>
+    <a class="hide-sm" href="privacy.html">プライバシー</a>
+    <a class="pill" href="https://apps.apple.com/jp/app/id6792729967">App Store</a>
+  </nav>
+</header>
 
-  <h2>推しくらべ（Oshi Check）とは</h2>
-  <div class="card">
-    <p><strong>推しくらべ（英語名: Oshi Check）</strong>は、友達と対面したときに、お互いの推しYouTubeチャンネルの共通点（かぶり）と相性度をその場で確認できるiOSアプリです。Googleアカウントでログインして自分のYouTube登録チャンネルを取り込み、共有してよいものだけを選んで、目の前の相手と端末どうしで照合します。一致した推しだけがお互いに表示され、それ以外は誰にも知られません。</p>
-    <p class="small" lang="en" style="margin-top:10px">Oshi Check (推しくらべ) is an iOS app that lets two people meeting face-to-face find out which YouTube channels they both subscribe to, along with a compatibility score. You sign in with Google to import your own YouTube subscriptions, choose which channels may be shared, and match directly device-to-device with the person in front of you. Only the channels you both have are revealed; everything else stays private.</p>
-  </div>
-
-  <h2>使い方は3ステップ</h2>
-  <div class="card step">
-    <div class="num">1</div>
-    <div>
-      <h3>推しを取り込む</h3>
-      <p>Googleアカウントでログインして、YouTubeの登録チャンネルを取り込みます。取り込んだ一覧は<strong>自分の端末にだけ</strong>保存され、<strong>共有していい推しだけを自分でオン</strong>にします。秘密にしたい推しはオフのままでOK。</p>
+<main id="content">
+  <section class="hero" aria-labelledby="hero-title">
+    <h1 id="hero-title" class="display">推しくらべ</h1>
+    <div class="hero-copy">
+      <p class="hero-lede">対面で、<br class="br-sm">推しの答え合わせ。</p>
+      <p class="hero-body">「推しくらべ」は、対面で、推しYouTubeチャンネルの「かぶり」と相性度をその場で答え合わせするiOSアプリです。</p>
+      <div class="get">
+        <a class="badge" href="https://apps.apple.com/jp/app/id6792729967"><img src="img/appstore-badge-ja.svg" alt="App Store からダウンロード" width="131" height="48"></a>
+        <p class="get-note">iOS アプリ・無料（App内課金あり）</p>
+      </div>
     </div>
-  </div>
-  <div class="card step">
-    <div class="num">2</div>
-    <div>
-      <h3>相手とつなぐ</h3>
-      <p>2人とも「相手とつなぐ」を押すだけ。<strong>その場の端末どうしが直接通信</strong>します（照合内容がサーバーを通ることはありません）。3人以上の「みんなでつなぐ」もあります。</p>
-    </div>
-  </div>
-  <div class="card step">
-    <div class="num">3</div>
-    <div>
-      <h3>結果を同時に見る</h3>
-      <p>ふたりの画面に<strong>同時に</strong>結果が開示されます。かぶった推しチャンネル、共通ジャンル、そして「推しかぶり度」。紙吹雪と一緒に盛り上がってください。</p>
-    </div>
-  </div>
 
-  <h2>プライバシーの仕組み</h2>
-  <div class="card">
-    <ul>
-      <li><strong>一致した推しだけ</strong>がお互いの画面に表示されます。</li>
-      <li>一致しなかった推し・登録リストの中身は、暗号学的手法（PSI: Private Set Intersection）により<strong>相手にも運営にも渡りません</strong>。</li>
-      <li>照合はその場の<strong>端末どうしの直接通信</strong>。登録チャンネルの一覧が外部サーバーに送信・保存されることはありません。</li>
-      <li>取り込んだ一覧（カタログ）は端末内のみに保存され、<strong>30日で自動的に消去</strong>されます。</li>
-    </ul>
-    <p class="small">詳しくは <a href="privacy.html">プライバシーポリシー</a> をご覧ください。</p>
-  </div>
+    <figure class="venn" aria-labelledby="venn-cap">
+      <svg viewBox="40 12 560 418" role="img" aria-labelledby="venn-cap" focusable="false">
+        <g class="set set-you">
+          <circle cx="245" cy="220" r="190"/>
+          <g class="redacted">
+            <rect x="155" y="96" width="74" height="18" rx="9"/>
+            <rect x="98" y="138" width="108" height="18" rx="9"/>
+            <rect x="110" y="180" width="84" height="18" rx="9"/>
+            <rect x="77" y="222" width="114" height="18" rx="9"/>
+            <rect x="127" y="264" width="72" height="18" rx="9"/>
+            <rect x="114" y="306" width="102" height="18" rx="9"/>
+            <rect x="183" y="348" width="66" height="18" rx="9"/>
+          </g>
+        </g>
+        <g class="set set-them">
+          <circle cx="395" cy="220" r="190"/>
+          <g class="redacted">
+            <rect x="410" y="96" width="114" height="18" rx="9"/>
+            <rect x="434" y="138" width="72" height="18" rx="9"/>
+            <rect x="446" y="180" width="102" height="18" rx="9"/>
+            <rect x="449" y="222" width="66" height="18" rx="9"/>
+            <rect x="441" y="264" width="74" height="18" rx="9"/>
+            <rect x="424" y="306" width="108" height="18" rx="9"/>
+            <rect x="391" y="348" width="84" height="18" rx="9"/>
+          </g>
+        </g>
+        <g class="lens">
+          <path d="M320 45.43 A190 190 0 0 1 320 394.57 A190 190 0 0 1 320 45.43 Z"/>
+          <g class="chip"><rect x="276" y="140" width="88" height="40" rx="20"/><text x="320" y="167">音楽</text></g>
+          <g class="chip"><rect x="264" y="200" width="112" height="40" rx="20"/><text x="320" y="227">ゲーム</text></g>
+          <g class="chip"><rect x="276" y="260" width="88" height="40" rx="20"/><text x="320" y="287">学び</text></g>
+        </g>
+        <text class="set-label you" x="52" y="40">あなた</text>
+        <text class="set-label them" x="588" y="40" text-anchor="end">相手</text>
+      </svg>
+      <figcaption id="venn-cap">イメージ図：ふたりの推しのうち、重なったところだけが両方の画面に出ます。</figcaption>
+    </figure>
+  </section>
 
-  <h2>YouTube API Services について</h2>
-  <div class="card">
+  <section class="about" id="about" aria-labelledby="about-title">
+    <h2 id="about-title">推しくらべ（Oshi Check）とは</h2>
+    <div class="about-cols">
+      <p><strong>推しくらべ（英語名: Oshi Check）</strong>は、友達と対面したときに、お互いの推しYouTubeチャンネルの共通点（かぶり）と相性度をその場で確認できるiOSアプリです。Googleアカウントでログインして自分のYouTube登録チャンネルを取り込み、共有してよいものだけを選んで、目の前の相手と端末どうしで照合します。一致した推しだけがお互いに表示され、それ以外は誰にも知られません。</p>
+      <p lang="en">Oshi Check (推しくらべ) is an iOS app that lets two people meeting face-to-face find out which YouTube channels they both subscribe to, along with a compatibility score. You sign in with Google to import your own YouTube subscriptions, choose which channels may be shared, and match directly device-to-device with the person in front of you. Only the channels you both have are revealed; everything else stays private.</p>
+    </div>
+  </section>
+
+  <section class="ledger" id="privacy" aria-labelledby="ledger-title">
+    <h2 id="ledger-title" class="display-2">見えるのは、<br class="br-sm">重なったところだけ。</h2>
+    <ol class="regions">
+      <li class="region region-match">
+        <svg class="glyph" viewBox="0 0 120 80" aria-hidden="true" focusable="false">
+          <rect class="g-field" x="1" y="1" width="118" height="78" rx="10"/>
+          <circle class="g-ring g-you" cx="47" cy="40" r="28"/><circle class="g-ring g-them" cx="73" cy="40" r="28"/>
+          <path class="g-lens" d="M60 15.13 A28 28 0 0 1 60 64.87 A28 28 0 0 1 60 15.13 Z"/>
+        </svg>
+        <h3>ふたりに見える</h3>
+        <div class="region-text">
+          <p><strong>一致した推しだけ</strong>がお互いの画面に表示されます。かぶった推しチャンネル、共通ジャンル、そして「推しかぶり度」。</p>
+          <p class="fine">登録しているお気に入りの件数と、各ジャンル階層のタグの種類数は、相手にも見えます（相性度を両者で同じ値にするため）。</p>
+        </div>
+      </li>
+      <li class="region region-apart">
+        <svg class="glyph" viewBox="0 0 120 80" aria-hidden="true" focusable="false">
+          <rect class="g-field" x="1" y="1" width="118" height="78" rx="10"/>
+          <path class="g-you-fill" d="M60 15.13 A28 28 0 1 0 60 64.87 A28 28 0 0 1 60 15.13 Z"/>
+          <path class="g-them-fill" d="M60 15.13 A28 28 0 1 1 60 64.87 A28 28 0 0 0 60 15.13 Z"/>
+          <circle class="g-ring g-you" cx="47" cy="40" r="28"/><circle class="g-ring g-them" cx="73" cy="40" r="28"/>
+        </svg>
+        <h3>お互いに見えない</h3>
+        <div class="region-text">
+          <p>一致しなかった推し・登録リストの中身は、暗号学的手法（PSI: Private Set Intersection）により<strong>相手にも運営にも渡りません</strong>。</p>
+          <p class="fine">共有していい推しだけを自分でオンにします。秘密にしたい推しはオフのままでOK。</p>
+        </div>
+      </li>
+      <li class="region region-outside">
+        <svg class="glyph" viewBox="0 0 120 80" aria-hidden="true" focusable="false">
+          <rect class="g-field g-field-on" x="1" y="1" width="118" height="78" rx="10"/>
+          <circle class="g-hole" cx="47" cy="40" r="28"/><circle class="g-hole" cx="73" cy="40" r="28"/>
+          <circle class="g-ring g-you" cx="47" cy="40" r="28"/><circle class="g-ring g-them" cx="73" cy="40" r="28"/>
+        </svg>
+        <h3>照合はサーバーを通らない</h3>
+        <div class="region-text">
+          <p>照合はその場の<strong>端末どうしの直接通信</strong>。登録チャンネルの一覧が外部サーバーに送信・保存されることはありません。</p>
+          <p class="fine">取り込んだ一覧（カタログ）は端末内のみに保存され、<strong>30日で自動的に消去</strong>されます。</p>
+        </div>
+      </li>
+    </ol>
+    <p class="ledger-more">詳しくは <a href="privacy.html">プライバシーポリシー</a> をご覧ください。</p>
+  </section>
+
+  <section class="how" id="how" aria-labelledby="how-title">
+    <h2 id="how-title" class="display-2">使い方は3ステップ</h2>
+    <ol class="steps">
+      <li class="step">
+        <div class="step-text">
+          <span class="step-num" aria-hidden="true">1</span>
+          <h3>推しを取り込む</h3>
+          <p>Googleアカウントでログインして、YouTubeの登録チャンネルを取り込みます。取り込んだ一覧は<strong>自分の端末にだけ</strong>保存され、<strong>共有していい推しだけを自分でオン</strong>にします。秘密にしたい推しはオフのままでOK。</p>
+        </div>
+        <figure class="shot">
+          <img src="img/step-1-choose.webp" width="720" height="1565" loading="lazy" decoding="async" alt="「登録済みを変更」の画面。チャンネルがジャンルごとに並び、相手に見せるかどうかを1件ずつスイッチで切り替える。">
+        </figure>
+      </li>
+      <li class="step">
+        <div class="step-text">
+          <span class="step-num" aria-hidden="true">2</span>
+          <h3>相手とつなぐ</h3>
+          <p>2人とも「相手とつなぐ」を押すだけ。<strong>その場の端末どうしが直接通信</strong>します（照合内容がサーバーを通ることはありません）。3人以上の「みんなでつなぐ」もあります。</p>
+        </div>
+        <figure class="shot">
+          <img src="img/step-2-connect.webp" width="720" height="1565" loading="lazy" decoding="async" alt="ホーム画面。「相手とつなぐ」と「みんなでつなぐ」のボタンが並ぶ。">
+        </figure>
+      </li>
+      <li class="step">
+        <div class="step-text">
+          <span class="step-num" aria-hidden="true">3</span>
+          <h3>結果を同時に見る</h3>
+          <p>ふたりの画面に<strong>同時に</strong>結果が開示されます。かぶった推しチャンネル、共通ジャンル、そして「推しかぶり度」。紙吹雪と一緒に盛り上がってください。</p>
+        </div>
+        <figure class="shot shot-result">
+          <img src="img/step-3-result.webp" width="720" height="1565" loading="lazy" decoding="async" alt="結果の画面。円グラフで推しかぶり度77%、その下に共通ジャンルと、深く一致したジャンルの一覧。">
+        </figure>
+      </li>
+    </ol>
+    <p class="shots-note">画面はストア掲載用のデモデータで撮影したものです。</p>
+  </section>
+
+  <section class="closing" aria-labelledby="get-title">
+    <h2 id="get-title" class="display-2">次に会うとき、<br class="br-sm">答え合わせ。</h2>
+    <div class="get">
+      <a class="badge" href="https://apps.apple.com/jp/app/id6792729967"><img src="img/appstore-badge-ja.svg" alt="App Store からダウンロード" width="131" height="48"></a>
+      <p class="get-note">iOS アプリ・無料（App内課金あり）</p>
+    </div>
+  </section>
+
+  <section class="api" aria-labelledby="api-title">
+    <h2 id="api-title">YouTube API Services について</h2>
     <p>本アプリは YouTube API Services を使用しています。ご利用にあたっては <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube 利用規約</a> および <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a> が適用されます。アプリに許可したアクセス権は <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Googleアカウントのセキュリティ設定</a> からいつでも取り消せます。</p>
-  </div>
-
-  <footer>
-    <a href="privacy.html">プライバシーポリシー</a>
-    <a href="privacy_en.html" lang="en">Privacy Policy (English)</a>
-    <a href="privacy_ko.html" lang="ko">개인정보처리방침 (한국어)</a>
-    <a href="privacy_zh.html" lang="zh-Hant">隱私權政策 (繁體中文)</a>
-    <a href="mailto:nanana03info@gmail.com">お問い合わせ</a>
-    <p style="margin-top:10px">© 2026 推しくらべ (Oshi Check)</p>
-  </footer>
+  </section>
 </main>
+
+<footer class="site-foot">
+  <p class="foot-mark" aria-hidden="true">推しくらべ</p>
+  <ul class="foot-links">
+    <li><a href="privacy.html">プライバシーポリシー</a></li>
+    <li><a href="privacy_en.html" lang="en">Privacy Policy (English)</a></li>
+    <li><a href="privacy_ko.html" lang="ko">개인정보처리방침 (한국어)</a></li>
+    <li><a href="privacy_zh.html" lang="zh-Hant">隱私權政策 (繁體中文)</a></li>
+    <li><a href="mailto:nanana03info@gmail.com">お問い合わせ</a></li>
+  </ul>
+  <p class="copy">© 2026 推しくらべ (Oshi Check)</p>
+</footer>
 </body>
 </html>

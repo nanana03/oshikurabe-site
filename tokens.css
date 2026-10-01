@@ -1,0 +1,55 @@
+/* Hallmark · tokens · oshikurabe-site · design-system: design.md
+ * 色は「集合」の意味を持つ：you＝あなたの推し（シアン）／them＝相手の推し（ピンク）／match＝重なり（アンバー）
+ * 地の紺はストア用スクリーンショットの地色 #0E1026 と同じ（切り抜いた画面が地に溶ける）。 */
+:root {
+  /* paper / ink（紺の夜・hue 277） */
+  --color-paper:    oklch(18.5% 0.045 277);   /* #0E1026 */
+  --color-paper-2:  oklch(22.7% 0.056 275);   /* #151936 */
+  --color-paper-3:  oklch(26.6% 0.072 275);   /* #1C2148 */
+  --color-rule:     oklch(35.6% 0.101 275);   /* #2E3570 */
+  --color-ink:      oklch(97% 0.015 282);     /* #F3F4FF */
+  --color-ink-2:    oklch(82.6% 0.055 279);   /* #BEC3EA */
+  --color-ink-3:    oklch(70% 0.07 278);      /* 補助（大きい文字だけ） */
+
+  /* 集合の色 */
+  --color-you:      oklch(83.2% 0.102 232);   /* #7FD4FF＝アプリのタイトル文字の始点色 */
+  --color-them:     oklch(80.7% 0.139 345);   /* #FF9AD5＝同 終点色 */
+  --color-match:    oklch(85.8% 0.138 81);    /* #FFC65C＝「相手とつなぐ」ボタンの黄〜橙の中間 */
+  --color-match-ink: oklch(18.5% 0.045 277);  /* アンバーの上の文字 */
+  --color-focus:    oklch(85.8% 0.138 81);
+
+  /* 薄め（塗りの下地だけに使う。文字色には使わない） */
+  --color-you-wash:   oklch(83.2% 0.102 232 / 0.10);
+  --color-them-wash:  oklch(80.7% 0.139 345 / 0.10);
+  --color-match-wash: oklch(85.8% 0.138 81 / 0.20);
+  --color-veil:       oklch(18.5% 0.045 277 / 0.86);
+
+  /* 書体：表示＝Yusei Magic（アプリのタイトルと同じ書体）／本文＝OS の日本語ゴシック */
+  --font-display: "Yusei Magic", "Hiragino Maru Gothic ProN", "Hiragino Sans", "Yu Gothic UI", sans-serif;
+  --font-body: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", "Yu Gothic", Meiryo, system-ui, sans-serif;
+  --font-body-ko: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+  --font-body-zh: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-body-en: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", sans-serif;
+
+  /* 4pt スケール */
+  --space-3xs: 0.25rem; --space-2xs: 0.5rem; --space-xs: 0.75rem;
+  --space-sm: 1rem;     --space-md: 1.5rem;  --space-lg: 2rem;
+  --space-xl: 3rem;     --space-2xl: 4.5rem; --space-3xl: 7rem; --space-4xl: 10rem;
+
+  --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1.0625rem;
+  --text-lg: 1.25rem;   --text-xl: clamp(1.375rem, 1.1rem + 1.2vw, 1.875rem);
+  --text-2xl: clamp(1.75rem, 1.2rem + 2.6vw, 3.25rem);
+  --text-display: clamp(3.5rem, 1.6rem + 9vw, 9.5rem);
+
+  --measure: 38rem;
+  --page-max: 76rem;
+  --gutter: clamp(1rem, 0.4rem + 3vw, 3rem);
+
+  --radius-pill: 999px; --radius-shot: 1.75rem; --radius-sm: 0.5rem;
+  --rule: 1px solid var(--color-rule);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms; --dur-venn: 1100ms;
+}
